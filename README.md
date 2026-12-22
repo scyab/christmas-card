@@ -1,6 +1,6 @@
 # God jul!
 
-Ett pop-up-julkort i 3D som körs direkt i webbläsaren.
+Ett pop-up-julkort i 3D som körs direkt i webbläsaren. **[Öppna kortet](https://scyab.github.io/christmas-card/)**
 
 ![Kortet uppslaget: röd stuga, kyrka, gran, tomte och julbock i papper under norrsken](preview.jpg)
 
@@ -11,7 +11,7 @@ Allt ligger i `index.html`: inga bibliotek, inga bilder, inget byggsteg. Pappere
 Lägg till ett namn i länken så hamnar det på etiketten:
 
 ```
-https://<din-adress>/#till=Mormor
+https://scyab.github.io/christmas-card/#till=Mormor
 ```
 
 Namnet står efter `#` och skickas därför aldrig till servern.
@@ -33,11 +33,9 @@ Avsändaren ändras i `CARD` högst upp i skriptet.
 - Klicka på stugan.
 - Läs skylten bredvid bocken.
 
-## Publicera på GitHub Pages
+## Publicering
 
-Pusha till `main`, öppna **Settings → Pages**, välj **Deploy from a branch** och sedan `main` och `/ (root)`.
-
-Förhandsbilden i chattar och sociala medier kräver oftast en fullständig adress. Byt `preview.jpg` i taggen `og:image` mot hela länken när du vet den.
+Kortet ligger på GitHub Pages och uppdateras när något pushas till `main`. Byter du adress behöver du också ändra `og:url` och `og:image` högst upp i `index.html`, annars tappar delade länkar sin förhandsbild.
 
 ## Så fungerar det
 
